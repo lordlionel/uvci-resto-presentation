@@ -10,7 +10,6 @@ pas de code, uniquement des supports de présentation.
 - `PROJET UVCI.html` — page de présentation
 - `Test de l'application.mp4` — démonstration vidéo
 - `Capture d'écran de l'application web sur Android mobile.jpg` — aperçu mobile
-- `LORDLIONEL CV.pdf` — CV
 
 ## Code source
 
